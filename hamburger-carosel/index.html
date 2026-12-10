@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburger & Carousel</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <a href="#" class="logo">Explore.</a>
+
+        <!--Hamburger Button-->
+        <button class="hamburger" id="hambuger"
+        aria-label="Open navigation menu" 
+        aria-expanded="false">
+    
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </button>
+
+    <!-- Navigation Links -->
+     <nav class="nav-links" id="navLinks">
+
+        <a href="#">Home</a>
+        <a href="#">About</a>   
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+
+     </nav>
+        
+    </header>
+
+    <!-- Hero Section -->
+     <section class="hero">
+
+        <div class="hero-content">
+
+            <p>Discover our amazing products and services!</p>
+            <h1>Explore the World</h1>
+            <p>Beautiful places. Amazing experiences.
+                Endless Possibilities.
+            </p>
+
+            <button class="explore-btn">Get Started</button>
+
+        </div>
+
+     </section>
+
+     <!-- Carousel Section -->
+     <section class="carousel-section">
+
+        <h2>Explore beautiful places</h2>
+
+        <div class="carousel">
+
+            <!-- Slides -->
+            <div class="slides" id="slides">
+                <div class="slide-active">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwiXIJOaqwYUn4NACl3s3Mlwd56VKMiMQEYLg0GfwxZQ&s=10" alt="auto">
+
+                    <div class="slide-caption">
+                        <h3>Mountain Adventures</h3>
+                        <p>Discover nature's beauty and embark on thrilling journeys through majestic mountains.</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOZH7f_We3h77nBSggwnLnWFywkoxsqEij8zkzgThWQg&s=10" alt="auto">
+
+                    <div class="slide-caption">
+                        <h3>Mountain Adventures</h3>
+                        <p>Discover nature's beauty and embark on thrilling journeys through majestic mountains.</p>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRuLl6xAZd8_dohOpvKOGE9JNXqAksvk3mafBXTQKY9A&s=10" alt="auto">
+
+                    <div class="slide-caption">
+                        <h3>Mountain Adventures</h3>
+                        <p>Discover nature's beauty and embark on thrilling journeys through majestic mountains.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--Previous and Next Buttons-->
+            <button class="carousel-btn prev" id="prevBtn"
+            aria-label="Previous slide">&#10094</button>
+
+            <button class="carousel-btn next" id="nextBtn"
+            aria-label="Next slide">&#10095</button>
+
+        </div>
+
+        <!-- carousel indicators -->
+        <div class="dots" id="dots"></div>
+     </section>
+</body>
+</html>
